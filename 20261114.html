@@ -1,0 +1,570 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+       <header>
+       <h1>홍길동의 공식 홈페이지</h1>
+       <nav>
+           <ul>
+               <li><a href="#intro">소개</a></li>
+               <li><a href="#skills">스킬</a></li>
+           </ul>
+       </nav>
+   </header>
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <title>시맨틱 웹 표준 포트폴리오</title>
+</head>
+<body>
+
+    <!-- 1. 상단 머리글 영역 -->
+    <header>
+        <h1>김코딩의 포트폴리오</h1>
+        <p>AI와 함께 성장하는 신입 웹 퍼블리셔입니다.</p>
+        
+        <!-- 2. 내비게이션 메뉴 -->
+        <nav>
+            <ul>
+                <li><a href="#about">소개</a></li>
+                <li><a href="#skills">기술</a></li>
+                <li><a href="#contact">연락처</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <hr>
+
+    <!-- 3. 페이지 중심 본문 (단 1회 사용) -->
+    <main>
+        <!-- 첫 번째 주제 구역: 소개 -->
+        <section id="about">
+            <h2>자기소개</h2>
+            <p>비전공자이지만 꾸준한 실습으로 탄탄한 기본기를 쌓아가고 있습니다.</p>
+        </section>
+
+        <!-- 두 번째 주제 구역: 블로그 글/기사 형태 -->
+        <section id="skills">
+            <h2>학습 기록</h2>
+            <article>
+                <h3>오늘 배운 것: 시맨틱 태그의 장점</h3>
+                <p>div 태그만 쓰는 것보다 검색 엔진 최적화(SEO)와 접근성에 훨씬 유리합니다.</p>
+            </article>
+        </section>
+    </main>
+
+    <hr>
+
+    <!-- 4. 하단 바닥글 영역 -->
+    <footer>
+        <p>&copy; 2026 KimCoding. All rights reserved.</p>
+        <p>문의 메일: coding@example.com</p>
+    </footer>
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <title>시맨틱 웹 표준 포트폴리오</title>
+</head>
+<body>
+
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="웹 개발자를 꿈꾸는 학생의 개인 포트폴리오입니다.">
+  <title>나의 포트폴리오</title>
+</head>
+
+<body id="top">
+
+  <!-- 페이지 상단 -->
+  <header>
+    <h1>나의 포트폴리오</h1>
+    <p>
+      웹 개발자를 꿈꾸는 사람,
+      <em>끊임없이 배우고 성장합니다.</em>
+    </p>
+
+    <!-- 주요 메뉴 -->
+    <nav aria-label="주요 메뉴">
+      <ul>
+        <li><a href="#about">소개</a></li>
+        <li><a href="#skills">보유 기술</a></li>
+        <li><a href="#history">교육 및 이력</a></li>
+        <li><a href="#links">추천 사이트</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- 주요 콘텐츠 -->
+  <main>
+
+    <!-- 자기소개 영역 -->
+    <section id="about" aria-labelledby="about-title">
+      <h2 id="about-title">소개 (About Me)</h2>
+
+      <img
+        src="profile.jpg"
+        alt="나의 프로필 사진"
+        width="200"
+        height="200"
+      >
+
+      <p>
+        안녕하세요! 웹 개발을 배우고 있는 학생입니다.
+        <strong>사용자에게 편리한 웹사이트</strong>를
+        만드는 것이 목표입니다.
+      </p>
+    </section>
+
+    
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <meta name="description"
+        content="웹 개발 학습자 홍길동의 개인 포트폴리오">
+
+  <title>홍길동 | 개인 포트폴리오</title>
+
+  <style>
+    /* 기본 설정 */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: "Noto Sans KR", sans-serif;
+      line-height: 1.8;
+      color: #334155;
+      background: #f1f5f9;
+    }
+
+    a {
+      color: inherit;
+    }
+
+    a:focus-visible {
+      outline: 3px solid #2563eb;
+      outline-offset: 4px;
+    }
+
+    .skip-link {
+      position: absolute;
+      top: -100px;
+      left: 10px;
+      padding: 10px;
+      background: white;
+      color: #1d4ed8;
+      z-index: 100;
+    }
+
+    .skip-link:focus {
+      top: 10px;
+    }
+
+    /* 상단 영역 */
+    header {
+      background: #172554;
+      color: white;
+      text-align: center;
+      padding: 65px 20px 30px;
+    }
+
+    header h1 {
+      font-size: 36px;
+      margin-bottom: 12px;
+    }
+
+    header p {
+      color: #dbeafe;
+      margin-bottom: 30px;
+    }
+
+    header em {
+      color: #93c5fd;
+      font-style: normal;
+      font-weight: bold;
+    }
+
+    /* 메뉴 */
+    nav ul {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 12px;
+      list-style: none;
+    }
+
+    nav a {
+      display: block;
+      padding: 9px 18px;
+      border: 1px solid #64748b;
+      border-radius: 25px;
+      color: white;
+      text-decoration: none;
+      transition: 0.2s;
+    }
+
+    nav a:hover {
+      background: #3b82f6;
+      border-color: #3b82f6;
+    }
+
+    /* 메인 영역 */
+    main {
+      max-width: 1000px;
+      margin: 40px auto;
+      padding: 0 20px;
+    }
+
+    section {
+      background: white;
+      padding: 35px;
+      margin-bottom: 25px;
+      border-radius: 16px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+    }
+
+    section h2 {
+      font-size: 25px;
+      color: #172554;
+      margin-bottom: 20px;
+      padding-bottom: 12px;
+      border-bottom: 2px solid #dbeafe;
+    }
+
+    /* 자기소개 */
+    .profile {
+      display: flex;
+      align-items: center;
+      gap: 25px;
+      flex-wrap: wrap;
+    }
+
+    .profile-image {
+      width: 150px;
+      height: 150px;
+      border-radius: 50%;
+      background: #dbeafe;
+      color: #1d4ed8;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 35px;
+      font-weight: bold;
+      flex-shrink: 0;
+    }
+
+    .profile p {
+      flex: 1;
+      min-width: 200px;
+    }
+
+    .highlight {
+      color: #2563eb;
+      font-weight: bold;
+    }
+
+    /* 기술 목록 */
+    .skills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 15px;
+      list-style: none;
+    }
+
+    .skills li {
+      background: #eff6ff;
+      color: #1d4ed8;
+      padding: 12px 22px;
+      border-radius: 10px;
+      font-weight: bold;
+    }
+
+    /* 이력 표 */
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      text-align: center;
+    }
+
+    caption {
+      padding: 10px;
+      font-weight: bold;
+      color: #475569;
+    }
+
+    th, td {
+      padding: 14px;
+      border: 1px solid #e2e8f0;
+    }
+
+    th {
+      background: #eff6ff;
+      color: #1e3a8a;
+    }
+
+    /* 추천 사이트 */
+    .links {
+      padding-left: 25px;
+    }
+
+    .links li {
+      margin: 10px 0;
+    }
+
+    .links a {
+      color: #2563eb;
+      text-decoration: none;
+    }
+
+    .links a:hover {
+      text-decoration: underline;
+    }
+
+    /* 하단 영역 */
+    footer {
+      background: #172554;
+      color: white;
+      text-align: center;
+      padding: 30px 20px;
+    }
+
+    footer a {
+      color: #93c5fd;
+    }
+
+    footer address {
+      font-style: normal;
+      margin: 8px 0;
+    }
+
+    footer .top-link {
+      display: inline-block;
+      margin-top: 15px;
+    }
+
+    /* 모바일 반응형 */
+    @media (max-width: 600px) {
+      header {
+        padding: 45px 15px 25px;
+      }
+
+      header h1 {
+        font-size: 27px;
+      }
+
+      nav ul {
+        gap: 8px;
+      }
+
+      nav a {
+        padding: 7px 12px;
+        font-size: 14px;
+      }
+
+      main {
+        margin: 20px auto;
+        padding: 0 12px;
+      }
+
+      section {
+        padding: 22px 16px;
+      }
+
+      section h2 {
+        font-size: 21px;
+      }
+
+      .profile {
+        justify-content: center;
+        text-align: center;
+      }
+
+      table {
+        font-size: 13px;
+      }
+
+      th, td {
+        padding: 9px 5px;
+      }
+    }
+  </style>
+</head>
+
+<body id="top">
+
+  <a class="skip-link" href="#main">
+    본문 바로가기
+  </a>
+
+  <!-- 상단 영역 -->
+  <header>
+    <h1>홍길동의 포트폴리오</h1>
+
+    <p>
+      <em>배우고 도전하며 성장하는</em>
+      웹 개발 학습자입니다.
+    </p>
+
+    <!-- 메뉴 영역 -->
+    <nav aria-label="주요 메뉴">
+      <ul>
+        <li><a href="#about">나의 소개</a></li>
+        <li><a href="#skills">보유 기술</a></li>
+        <li><a href="#history">교육 이력</a></li>
+        <li><a href="#links">추천 사이트</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- 주요 콘텐츠 -->
+  <main id="main">
+
+    <!-- 소개 영역 -->
+    <section id="about">
+      <h2>나를 소개합니다</h2>
+
+      <div class="profile">
+        <div class="profile-image"
+             role="img"
+             aria-label="홍길동의 프로필 이미지">
+          홍길동
+        </div>
+
+        <p>
+          안녕하세요! 웹 개발을 배우고 있는
+          <strong>홍길동</strong>입니다.<br>
+          HTML과 CSS를 활용하여 웹사이트를 제작하고
+          JavaScript를 공부하며
+          <span class="highlight">
+            더 나은 웹 개발자
+          </span>
+          가 되기 위해 노력하고 있습니다.
+        </p>
+      </div>
+    </section>
+
+    <!-- 기술 영역 -->
+    <section id="skills">
+      <h2>보유 기술</h2>
+
+      <ul class="skills">
+        <li>HTML5</li>
+        <li>CSS3</li>
+        <li>JavaScript</li>
+        <li>웹 접근성</li>
+        <li>반응형 웹</li>
+      </ul>
+    </section>
+
+    <!-- 교육 및 이력 영역 -->
+    <section id="history">
+      <h2>교육 및 학습 이력</h2>
+
+      <table>
+        <caption>개인 교육 및 학습 현황</caption>
+
+        <thead>
+          <tr>
+            <th scope="col">기간</th>
+            <th scope="col">교육 내용</th>
+            <th scope="col">학습 상태</th>
+          </tr>
+        </thead>
+
+        <tbody>
+          <tr>
+            <td>2026년</td>
+            <td>HTML5 기초 및 실습</td>
+            <td>학습 중</td>
+          </tr>
+
+          <tr>
+            <td>2026년</td>
+            <td>CSS3 웹 디자인</td>
+            <td>학습 중</td>
+          </tr>
+
+          <tr>
+            <td>2026년</td>
+            <td>JavaScript 기초</td>
+            <td>학습 예정</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <!-- 추천 사이트 영역 -->
+    <section id="links">
+      <h2>추천 학습 사이트</h2>
+
+      <ul class="links">
+        <li>
+          <a href="https://www.w3.org/"
+             target="_blank"
+             rel="noopener noreferrer">
+            W3C 공식 홈페이지
+          </a>
+          - 웹 표준 정보
+        </li>
+
+        <li>
+          <a href="https://developer.mozilla.org/ko/"
+             target="_blank"
+             rel="noopener noreferrer">
+            MDN 웹 문서
+          </a>
+          - HTML, CSS, JavaScript 학습
+        </li>
+
+        <li>
+          <a href="https://validator.w3.org/"
+             target="_blank"
+             rel="noopener noreferrer">
+            W3C HTML 검사기
+          </a>
+          - HTML 문법 검사
+        </li>
+      </ul>
+    </section>
+
+  </main>
+
+  <!-- 하단 영역 -->
+  <footer>
+    <p>
+      &copy; 2026 홍길동의 포트폴리오.
+      모든 권리 보유.
+    </p>
+
+    <address>
+      문의 이메일:
+      <a href="mailto:example@email.com">
+        example@email.com
+      </a>
+    </address>
+
+    <a class="top-link" href="#top">
+      ▲ 맨 위로 이동
+    </a>
+  </footer>
+
+</body>
+</html>

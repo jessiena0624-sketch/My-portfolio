@@ -1,0 +1,183 @@
+
+/* 전체 기본 설정 */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, "Malgun Gothic", sans-serif;
+    background-color: #ffffff;
+    color: #111111;
+}
+
+/* 상단 내비게이션 */
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    background-color: #ed55a8;
+    padding: 25px 8%;
+}
+
+.logo {
+    font-size: 28px;
+    font-weight: bold;
+}
+
+.nav ul {
+    display: flex;
+    list-style: none;
+    gap: 80px;
+}
+
+.nav a {
+    text-decoration: none;
+    color: #111111;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.nav a:hover {
+    color: #ffffff;
+}
+
+/* 히어로 배너 */
+.hero {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+
+    padding: 120px 20px;
+}
+
+.hero h1 {
+    font-size: 42px;
+    font-weight: normal;
+    margin-bottom: 60px;
+}
+
+.hero p {
+    font-size: 18px;
+    margin-bottom: 100px;
+}
+
+/* 프로젝트 보기 버튼 */
+.hero-btn {
+    display: inline-block;
+    background-color: #f9d9e9;
+    color: #111111;
+
+    text-decoration: none;
+    font-size: 22px;
+
+    padding: 30px 80px;
+    border: 1px solid #cccccc;
+    border-radius: 60px;
+
+    transition: 0.3s;
+}
+
+.hero-btn:hover {
+    background-color: #ed55a8;
+    color: #ffffff;
+    transform: translateY(-5px);
+}
+
+/* 프로젝트 영역 */
+.projects {
+    padding: 0 30px 80px;
+}
+
+.projects h2 {
+    font-size: 30px;
+    margin: 0 0 40px 50px;
+}
+
+/* 프로젝트 카드 3단 정렬 */
+.project-container {
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+}
+
+/* 개별 프로젝트 카드 */
+.project-card {
+    flex: 1;
+    border: 1px solid #dddddd;
+    border-radius: 10px;
+    overflow: hidden;
+    text-align: center;
+
+    transition: 0.3s;
+}
+
+.project-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+}
+
+/* 프로젝트 이미지 */
+.project-card img {
+    width: 100%;
+    height: 140px;
+    object-fit: cover;
+    display: block;
+}
+
+/* 카드 내부 텍스트 */
+.card-info {
+    padding: 20px;
+}
+
+.card-info h3 {
+    font-size: 25px;
+    margin-bottom: 5px;
+}
+
+.card-info p {
+    font-size: 18px;
+}
+
+/* 하단 푸터 */
+footer {
+    background-color: #f9d9e9;
+    text-align: center;
+    padding: 25px;
+}
+
+/* 모바일 화면 대응 */
+@media (max-width: 768px) {
+
+    .header {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .nav ul {
+        gap: 25px;
+    }
+
+    .nav a {
+        font-size: 18px;
+    }
+
+    .hero h1 {
+        font-size: 28px;
+    }
+
+    .hero p {
+        font-size: 15px;
+    }
+
+    .project-container {
+        flex-direction: column;
+    }
+
+    .projects h2 {
+        margin-left: 0;
+    }
+}

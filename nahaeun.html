@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>책갈피 앵커 링크 실습</title>
+
+    <style>
+        html {
+            scroll-behavior: smooth;
+        }
+
+        section {
+            min-height: 300px;
+            padding: 30px;
+            border-bottom: 1px solid #ccc;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- 페이지 상단 메뉴 -->
+    <h1 id="top">나의 소개 페이지</h1>
+
+    <nav>
+        <!-- href="#소개"와 section의 id="소개"가 연결됩니다. -->
+        <a href="#intro">소개로 이동</a> |
+
+        <!-- href="#hobby"와 section의 id="hobby"가 연결됩니다. -->
+        <a href="#hobby">취미로 이동</a> |
+
+        <!-- href="#career"와 section의 id="career"가 연결됩니다. -->
+        <a href="#career">이력으로 이동</a>
+    </nav>
+
+
+    <!-- 1. 소개 섹션 -->
+    <section id="intro">
+        <h2>소개</h2>
+        <p>안녕하세요! 저는 웹 프론트엔드 개발자를 꿈꾸는 사람입니다.</p>
+        <p>HTML, CSS, JavaScript를 공부하고 있습니다.</p>
+
+        <!-- 클릭하면 id="top" 위치로 이동합니다. -->
+        <a href="#top"># 맨 위로 올라가기</a>
+    </section>
+    <!-- 2. 취미 섹션 -->
+    <section id="hobby">
+        <h2>취미</h2>
+        <p>저의 취미는 독서와 음악 감상입니다.</p>
+        <p>새로운 기술을 배우고 직접 만들어 보는 것도 좋아합니다.</p>
+
+        <!-- 클릭하면 id="top" 위치로 이동합니다. -->
+        <a href="#top"># 맨 위로 올라가기</a>
+    </section>
+    <!-- 3. 이력 섹션 -->
+    <section id="career">
+        <h2>이력</h2>
+        <p>HTML5와 CSS3를 학습하고 있습니다.</p>
+        <p>앞으로 다양한 웹 프로젝트를 진행할 계획입니다.</p>
+
+        <!-- 클릭하면 id="top" 위치로 이동합니다. -->
+        <a href="#top"># 맨 위로 올라가기</a>
+    </section>
+
+</body>
+</html>
